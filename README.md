@@ -1,13 +1,14 @@
 # AIvy Public Website
 
-Public-facing legal pages for [AIvy](https://store.steampowered.com/) (VRM Desktop Mascot).
+Public-facing legal pages for AIvy (VRM Desktop Mascot).
 
 ## Documents
 
+- [Terms of Use / 利用規約](https://aivy-app.github.io/website/terms.html)
 - [Privacy Policy / プライバシーポリシー](https://aivy-app.github.io/website/privacy.html)
-- [End User License Agreement / エンドユーザー使用許諾契約書](https://aivy-app.github.io/website/eula.html)
-- [Terms of Service / 利用規約](https://aivy-app.github.io/website/terms.html)
+
+`eula.html` redirects to the Terms of Use.
 
 ## Contact
 
-aivy.support@gmail.com
+Quon System LLC — contact@quon-sys.com
